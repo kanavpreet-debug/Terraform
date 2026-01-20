@@ -1,6 +1,13 @@
 # Terraform 
+What is Terraform?
+Terraform is an Infrastructure as Code tool that allows us to define, provision, and manage infrastructure using declarative configuration files instead of manual steps.
 
-**Terraform State File** —\> Terraform by default store state file in local , but we need to declare below block for storing in remote state(we dont want it to get corrupted ,deleted etc). Terraform state backend in S3 and locking in DynamoDB  for AWS.
+Using Terraform, we describe what infrastructure we want—such as servers, networks, databases, or Kubernetes clusters—and Terraform automatically figures out how to create or update it across cloud providers like AWS, Azure, or GCP.
+
+It maintains a state file to track real infrastructure, supports planning changes before applying them, and ensures consistency, version control, and repeatability.
+Terraform is widely used to automate cloud infrastructure, enable faster deployments, reduce configuration drift, and manage scalable, production-grade systems reliably.
+
+**Terraform State File** —\> Terraform by default store state file in local, but we need to declare below block for storing in remote state(we dont want it to get corrupted ,deleted etc). Terraform state backend in S3 and locking in DynamoDB  for AWS.
 
 **Why we need state locking?**  
 Answer: So that 2 changes can’t be applied at the same time, leading to corruption of the file.  
