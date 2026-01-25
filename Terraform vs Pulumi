@@ -233,7 +233,7 @@ Final Verdict (Strong Closing)
 Pulumi treats infrastructure as software and is best suited for developer-heavy teams with complex logic requirements. 
 Terraform treats infrastructure as infrastructure, prioritizing predictability, governance, and scale, which makes it the preferred choice for enterprises and SRE teams.
 
-##Short Answer## 
+Short Answer
 
 Terraform is declarative, widely adopted, and ideal for enterprise-scale infrastructure. 
 Pulumi offers more flexibility by using real programming languages but introduces additional complexity. For large organizations and SRE roles, Terraform is usually the better fit.
